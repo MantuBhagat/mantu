@@ -1,0 +1,40 @@
+{
+	"motd": {
+		"cloudBuildErrorAfter": 1594252800000,
+		"cloudBuildWarnAfter": 1590019200000,
+		"defaultNode10After": 1594252800000,
+		"minVersion": "3.0.5",
+		"node8DeploysDisabledAfter": 1613390400000,
+		"node8RuntimeDisabledAfter": 1615809600000,
+		"node8WarnAfter": 1600128000000,
+		"fetched": 1743026246448
+	},
+	"usage": true,
+	"analytics-uuid": "d5ae5ff3-fb90-4d11-9943-4a98701e5d5b",
+	"user": {
+		"iss": "accounts.google.com",
+		"azp": "563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com",
+		"aud": "563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com",
+		"sub": "116569641237470166184",
+		"email": "quantumcoderrr@gmail.com",
+		"email_verified": true,
+		"at_hash": "PI9ObbVdY8wIX5Ee9K7Ouw",
+		"iat": 1743026582,
+		"exp": 1743030182
+	},
+	"tokens": {
+		"expires_at": 1743062626822,
+		"refresh_token": "1//0gBEkiG1x4HsuCgYIARAAGBASNwF-L9IrZEx8nYWaqnTGa_u4WD3rOM2X79ctliYfdxEkhm6cXG2idT7u4IW9_s5HsvQ9JwZ7GX4",
+		"scopes": [],
+		"access_token": "ya29.a0AeXRPp6RkdTparLIRFd-7ro25j-TCzF5xJG-z4MhZ58wTZvOcj6YSzYwbsCohea__j9HAA6l1KXXcqMVsFQ9vf6SvWLFI-vsQaXyjx3aVhH8Ajiee2IAERp8zi4I8OBp3dT4gFjJofJfMXzI4rl7P6z7Uq4feipzszLwKBIVHePnAeUaCgYKATESARASFQHGX2Mi4bGPIA_oajqa8lLRNjRBWA0182",
+		"expires_in": 3599,
+		"scope": "https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/cloud-platform https://www.googleapis.com/auth/firebase openid https://www.googleapis.com/auth/cloudplatformprojects.readonly",
+		"token_type": "Bearer",
+		"id_token": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjgyMWYzYmM2NmYwNzUxZjc4NDA2MDY3OTliMWFkZjllOWZiNjBkZmIiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJhY2NvdW50cy5nb29nbGUuY29tIiwiYXpwIjoiNTYzNTg0MzM1ODY5LWZncmhnbWQ0N2JxbmVraWo1aThiNXByMDNobzg0OWU2LmFwcHMuZ29vZ2xldXNlcmNvbnRlbnQuY29tIiwiYXVkIjoiNTYzNTg0MzM1ODY5LWZncmhnbWQ0N2JxbmVraWo1aThiNXByMDNobzg0OWU2LmFwcHMuZ29vZ2xldXNlcmNvbnRlbnQuY29tIiwic3ViIjoiMTE2NTY5NjQxMjM3NDcwMTY2MTg0IiwiZW1haWwiOiJxdWFudHVtY29kZXJyckBnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwiYXRfaGFzaCI6Im56cUxCYTVhSllySzRpNHJfQnVmdUEiLCJpYXQiOjE3NDMwNTkwMjgsImV4cCI6MTc0MzA2MjYyOH0.QcvA-kiOrjeg7SOE53FCW03zBxhQYVxHDkz1qRY2R2h4Chqp_wi0YCf-DPi2qxYJ7q9x5zk3b1XF5sYOELwI27fIW-mOlX9_X7rwdtmTuDRzwvZYN122eS6m9hhskY0AtQGQaZ93mYspyI5orzIrMxbWaIiEZVAUxyf5J33fgU-o0h8OSOuUYSw_D8uIpZVbfH_uHQGhOY3MjAqwgi5rYzibIVhwBlc51PPZ9Ma44mUFEUnqEdHhaflLOOW2WKDltqqRlAF5dhUj3brGbvfVb6JDM51EHLxgnBRc2vmEitOnkJcfXR5x0GINk8xAe_xP76cdGs-bCFXGYI_LwZC84Q"
+	},
+	"lastError": 1743058310648,
+	"activeProjects": {
+		"C:\\Users\\mantu\\OneDrive\\Desktop\\Menter-X": "menterx-61857",
+		"C:\\Users\\mantu\\OneDrive\\Desktop\\Menter-X\\menter-x": "menterx-61857"
+	}
+}
